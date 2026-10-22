@@ -8,6 +8,51 @@
  "orientation": "any",
  "background_color": "#1b1f26",
  "theme_color": "#1b1f26",
+ "share_target": {
+  "action": "./share-target",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+   "files": [
+    {
+     "name": "file",
+     "accept": [
+      "*/*",
+      "application/pdf",
+      "application/octet-stream",
+      "model/*",
+      "application/*",
+      "text/*",
+      ".x_t",
+      ".xmt_txt",
+      ".stp",
+      ".step",
+      ".igs",
+      ".iges",
+      ".brep",
+      ".stl",
+      ".obj",
+      ".ply",
+      ".3mf",
+      ".glb",
+      ".gltf",
+      ".fbx",
+      ".dae",
+      ".wrl",
+      ".amf",
+      ".dxf",
+      ".pdf",
+      ".docx",
+      ".xlsx",
+      ".xls",
+      ".csv",
+      ".ods",
+      ".pptx"
+     ]
+    }
+   ]
+  }
+ },
  "icons": [
   {
    "src": "icon-192.png",
